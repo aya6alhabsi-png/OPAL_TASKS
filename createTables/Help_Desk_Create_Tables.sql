@@ -1,5 +1,3 @@
--- Help Desk System - CREATE TABLE statements (SQL Server)
-
 -- Table 1: Role
 CREATE TABLE role (
     role_id INT IDENTITY(1,1) PRIMARY KEY,
